@@ -14,7 +14,6 @@ Anck-su-namun
 Anestesia
 Antonio Montana
 Apollo Once
-Arcanist Healer
 Arcanjo Horus
 Aura Max
 Baianinha Do Leo
@@ -117,7 +116,6 @@ Erre Pedro
 Esquilo
 Eternal Flammer
 Eu Tanko Fi
-Extraterrestre
 Fake Kenshi
 Fiscalia General
 Fjordstrider
@@ -315,7 +313,6 @@ Rei Alencer
 Rei Bugado
 Remenber Skul
 Renato Cariane
-Reptiliano
 Reyzor
 Rhadamanthys
 Right Side
