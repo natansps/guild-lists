@@ -1,9 +1,7 @@
 Abarrotes Camacho
-Acab
 Aeonpulse
 Aguiar Lindao
 Aileri
-Akangasha
 Alejitoz
 Alejo Blue
 Ali Al-bulaihi
@@ -64,7 +62,6 @@ Combwe
 Copeirito
 Copperfield
 Cornodois
-Crayzoll
 Cris Lowe
 Curador de Brujas
 Curandeiro Do Role
@@ -122,7 +119,6 @@ Eternal Flammer
 Eu Tanko Fi
 Extraterrestre
 Fake Kenshi
-Fast Attack
 Fiscalia General
 Fjordstrider
 Flam Dtona
@@ -152,7 +148,6 @@ Heineken
 Hell To Make
 Hellfirefighter
 Highly
-Hoorchee
 Hustlink
 Igaao Bonebreaker
 Igao
@@ -227,7 +222,6 @@ Mandala Isback
 Manibad
 Marlboro
 Marolo Atomico
-Mastah
 Master Fly
 Master Loucoo
 Mastereq
@@ -408,13 +402,10 @@ Tumixa
 Vaex Shadowleaf
 Vahlok
 Valente Pingo
-Ventonegro
 Vexor
-Vingador
 Vnzla-city
 Volcky
 Vt Atentado
-Wariatka
 Warrior Death
 Wherko Fivethree
 Will Selfort
