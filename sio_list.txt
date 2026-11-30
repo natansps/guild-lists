@@ -214,7 +214,6 @@ Marlboro
 Marolo Atomico
 Master Fly
 Master Loucoo
-Mastereq
 Matador De Vanguard
 Medasyo
 Meguimin
@@ -317,7 +316,6 @@ Senpai
 Shade Armagedon
 Shadow Of Inferno
 Shooter Mencho
-Siemano Soprano
 Sijan Tophh
 Simpa Tia
 Sir Nepech
