@@ -12,13 +12,11 @@ Bold On
 Bomberman Legend
 Bracinho De Draptor
 Bruxo
-Bugs Bunny
 Caguei No Mato
 Canario Belga
 Cardique
 Carechimpa
 Chaverinho
-Chiclets
 Children Fat
 Cris Lowe
 Dany Warmonster
@@ -107,7 +105,6 @@ Pai do Guiziino
 Pais Das Maravilhas
 Pala Baloso
 Pantei Jelado
-Patul Mix
 Perrozito Loko
 Phantasm Tank
 Plagenz
@@ -138,7 +135,6 @@ Stalker
 Sucuri
 Swarovisk
 Tank Abbott
-Tazmania
 Teoprimi
 Terreneitor
 Thalim De Parafal
