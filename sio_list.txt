@@ -62,7 +62,6 @@ Hustlink
 Hygge
 Igaao Bonebreaker
 Igao
-Igao Bolado
 Ikz Majo
 Isla
 Jowz
@@ -109,7 +108,6 @@ Natividady
 Neorozyy
 New Age
 Nightblood
-No Drugs
 Noplayme
 Old Acko
 Old Vela Grossa
@@ -148,6 +146,7 @@ Smash Burguer
 Solsticio De Verao
 Sorcerer Manipulator
 Sorczim
+Soulblack Id
 Stalker
 Sucuri
 Swarovisk
