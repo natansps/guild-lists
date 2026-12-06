@@ -14,11 +14,13 @@ Bold On
 Bomberman Legend
 Bracinho De Draptor
 Bruxo
+Bruxo Morfeu
 Caguei No Mato
 Canario Belga
 Cardique
 Carechimpa
 Children Fat
+Combwe
 Cris Lowe
 Curandeiro Do Role
 Dany Warmonster
@@ -116,11 +118,13 @@ Pai do Guiziino
 Pais Das Maravilhas
 Pala Baloso
 Pantei Jelado
+Peguei no Grandao
 Perrozito Loko
 Phantasm Tank
 Phzerah Rp
 Plagenz
 Policarpo
+Power Abuser
 Project Wladislaw
 Project Xitolao
 Project Zigyy Marly
@@ -169,6 +173,7 @@ Traditional Rp
 Tradizionale Ed
 Trafalgar Law-sz
 Tras Lowe
+True Unknown
 Tumixa
 Vaex Shadowleaf
 Warrior Death
