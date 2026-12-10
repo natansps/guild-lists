@@ -12,6 +12,7 @@ Bellaa
 Bellarion
 Bold On
 Bomberman Legend
+Borrado Chutado
 Bruxo
 Bruxo Morfeu
 Caguei No Mato
@@ -125,7 +126,6 @@ Pupa Chau
 Radiant Edge
 Rafao
 Ram Zes
-Rbt Ativo
 Rei Alencer
 Renato Cariane
 Rhadamanthys
