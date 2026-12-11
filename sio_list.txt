@@ -9,6 +9,7 @@ Antonio Montana
 Arierom
 Asking Alexandria
 Askov
+Audxoss
 Aura Max
 Baianinha Do Leo
 Baro Ironbolt
@@ -54,6 +55,7 @@ Erre Pedro
 Esquilo
 Eternal Flammer
 Eu Tanko Fi
+Fake Kenshi
 Flam Dtona
 Freyr
 Funkyzy
@@ -61,6 +63,7 @@ Gabacho
 Gangster
 Gdzerah
 Gekkeso
+Ghost Nomad
 Gnomyy
 Good Hands
 Good Job
@@ -73,6 +76,7 @@ Igaao Bonebreaker
 Igao Bomba
 Ikz Majo
 Isla
+Jalin Habey
 Jowz
 Jymps
 Kadu Onne
@@ -146,6 +150,7 @@ Radiant Edge
 Rafao
 Ram Zes
 Rei Alencer
+Rem-rem
 Renato Cariane
 Rhadamanthys
 Right Side
@@ -159,15 +164,19 @@ Saruman
 Shade Armagedon
 Shadow Of Inferno
 Shooter Mencho
+Sixte
 Smash Burguer
 Sociopath
 Solsticio De Verao
 Sorc Bandido
+Sorcerer Alone
 Sorcerer Manipulator
 Sorczim
 Soulblack Id
 Stalker
 Sucuri
+Sujeto
+Susukc
 Swarovisk
 Sylvano Windrunner
 Tank Abbott
@@ -192,7 +201,9 @@ Tumixa
 Vaex Shadowleaf
 Vahlok
 Valente Pingo
+Vegetto
 Warrior Death
+Watanabe
 Wyhsiyt
 Xeosnar
 Xerife Chefe
