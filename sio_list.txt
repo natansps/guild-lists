@@ -13,6 +13,7 @@ Bellarion
 Bold On
 Bomberman Legend
 Borrado Chutado
+Brabox Telario
 Bruxo
 Bruxo Morfeu
 Caguei No Mato
@@ -22,6 +23,7 @@ Children Fat
 Combwe
 Cris Lowe
 Curandeiro Do Role
+Danfer Paralize
 Dany Warmonster
 Desoxirribonucleico
 Destroyer Old
@@ -52,8 +54,11 @@ Funkyzy
 Gabacho
 Gangster
 Gdzerah
+Gnomyy
 Good Hands
 Good Job
+Grinchzera
+Gui Zera
 Hell To Make
 Hustlink
 Hygge
@@ -166,6 +171,7 @@ Trafalgar Law-sz
 Tras Lowe
 Tumixa
 Vaex Shadowleaf
+Valente Pingo
 Warrior Death
 Xeosnar
 Xerife Chefe
