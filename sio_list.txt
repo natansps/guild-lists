@@ -1,10 +1,14 @@
 Aileri
 Alejo Blue
+Alemao Highaura
 Ali Al-bulaihi
 Alta Lacra Crush
+Alta Lacra Enpinta
 Alvin Gandalf
 Antonio Montana
+Arierom
 Asking Alexandria
+Askov
 Aura Max
 Baianinha Do Leo
 Baro Ironbolt
@@ -14,6 +18,7 @@ Bold On
 Bomberman Legend
 Borrado Chutado
 Brabox Telario
+Brad Rp
 Bruxo
 Bruxo Morfeu
 Caguei No Mato
@@ -25,6 +30,7 @@ Cris Lowe
 Curandeiro Do Role
 Danfer Paralize
 Dany Warmonster
+Dead Runner Respawn
 Desoxirribonucleico
 Destroyer Old
 Dieguinsz
@@ -54,6 +60,7 @@ Funkyzy
 Gabacho
 Gangster
 Gdzerah
+Gekkeso
 Gnomyy
 Good Hands
 Good Job
@@ -86,6 +93,7 @@ Lagrimas
 Leonlel
 Li Shenlong
 Liebe
+Linha
 Little Guun
 Luanzerah
 Lucas Paladino
@@ -96,11 +104,14 @@ Maldito Dani
 Mandala Isback
 Marlboro
 Marolo Atomico
+Master Fly
 Master Rullex
+Mec Fantasy
 Medasyo
 Meliodas Billionaire
 Meliodas Retired
 Mequetref
+Miil Fitas
 Mijei No Pe
 Milimetrico
 Mndla Forfun
@@ -108,6 +119,7 @@ Momo Ayase
 Nada Muda
 Natan
 Natividady
+Nature
 Neorozyy
 New Age
 Nightblood
@@ -117,11 +129,13 @@ Old Acko
 Only Up
 Pai do Guiziino
 Pais Das Maravilhas
+Pala Baloso
 Pantei Jelado
 Peguei no Grandao
 Perrozito Loko
 Phantasm Tank
 Phzerah Rp
+Pistolinha Vapo Vapo
 Plagenz
 Power Abuser
 Project Wladislaw
@@ -146,16 +160,20 @@ Shade Armagedon
 Shadow Of Inferno
 Shooter Mencho
 Smash Burguer
+Sociopath
 Solsticio De Verao
+Sorc Bandido
 Sorcerer Manipulator
 Sorczim
 Soulblack Id
 Stalker
 Sucuri
 Swarovisk
+Sylvano Windrunner
 Tank Abbott
 Tansito Terror
 Teoprimi
+Th Dominante
 Thalim De Parafal
 Thalim Do Jacare
 The Just
@@ -166,14 +184,18 @@ Thotthzed
 Tomy Hit
 Tomy Machado
 Tomy Porrada
+Traditional Rp
 Tradizionale
 Trafalgar Law-sz
 Tras Lowe
 Tumixa
 Vaex Shadowleaf
+Vahlok
 Valente Pingo
 Warrior Death
+Wyhsiyt
 Xeosnar
 Xerife Chefe
 Yayo Louco
 Zampino
+Zior
