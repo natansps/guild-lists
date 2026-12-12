@@ -1,3 +1,4 @@
+Aczino
 Aileri
 Alejo Blue
 Alemao Highaura
@@ -21,7 +22,6 @@ Borrado Chutado
 Brabox Telario
 Brad Rp
 Bruxo
-Bruxo Morfeu
 Caguei No Mato
 Cardique
 Carechimpa
@@ -30,11 +30,9 @@ Combwe
 Cris Lowe
 Curandeiro Do Role
 Danfer Paralize
-Dany Warmonster
 Dead Runner Respawn
 Desoxirribonucleico
 Destroyer Old
-Dieguinsz
 Diieguinsz
 Dominant Megazzor
 Domino Edited
@@ -69,6 +67,7 @@ Good Hands
 Good Job
 Grinchzera
 Gui Zera
+Hakimi
 Hell To Make
 Hustlink
 Hygge
@@ -76,7 +75,9 @@ Igaao Bonebreaker
 Igao Bomba
 Ikz Majo
 Isla
+It Bandidao
 Jalin Habey
+Jelu
 Jowz
 Jymps
 Kadu Onne
@@ -110,11 +111,13 @@ Marlboro
 Marolo Atomico
 Master Fly
 Master Rullex
+Mata Puercos
 Mec Fantasy
 Medasyo
 Meliodas Billionaire
 Meliodas Retired
 Mequetref
+Micky
 Miil Fitas
 Mijei No Pe
 Milimetrico
@@ -126,6 +129,7 @@ Natividady
 Nature
 Neorozyy
 New Age
+Neymar
 Nightblood
 Noplayme
 Odisseia Passivo
@@ -155,6 +159,7 @@ Renato Cariane
 Rhadamanthys
 Right Side
 Riin
+Robin Sem Hood
 Ruso
 Sabo Tache
 Sacii De Patinete
@@ -198,7 +203,6 @@ Trafalgar Law-sz
 Tras Lowe
 Tumixa
 Vaex Shadowleaf
-Vahlok
 Valente Pingo
 Vegetto
 Warrior Death
