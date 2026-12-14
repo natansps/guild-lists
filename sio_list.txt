@@ -132,6 +132,7 @@ Marlboro
 Marolo Atomico
 Master Fly
 Master Rullex
+Master Sinaloa
 Mata Puercos
 Mec Fantasy
 Medasyo
@@ -221,6 +222,7 @@ Teoprimi
 Th Dominante
 Thalim De Parafal
 Thalim Do Jacare
+The Blacklist
 The Just
 The Vasco Pro
 Thigs Leader
@@ -248,3 +250,4 @@ Xerife Chefe
 Yayo Louco
 Zampino
 Zior
+Zurdoo
