@@ -63,6 +63,7 @@ Eldel Chrisz
 Elena
 Elithe Ek
 End Game
+Energy
 Enfasis
 Enyghma
 Eolo
@@ -106,6 +107,7 @@ Isla
 It Bandidao
 Jeffin
 Jelu
+Jin-woo
 Jymps
 Kadu Onne
 Kamilhin Rabou
@@ -276,4 +278,5 @@ Xerife Chefe
 Yayo Louco
 Zampino
 Zior
+Zukuna
 Zurdoo
