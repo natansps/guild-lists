@@ -6,6 +6,7 @@ Ali Al-bulaihi
 Alta Lacra Crush
 Alta Lacra Enpinta
 Alvin Gandalf
+Amidamaru
 Arierom
 Asking Alexandria
 Askov
@@ -52,7 +53,6 @@ Download System
 Driel
 Drift Toknight
 Duboy Sz
-Duboyzin
 Earth
 Earthx
 Edzyn
@@ -214,6 +214,7 @@ Samu
 Saori
 Saruman
 Sebas Tian
+Serverus
 Shade Armagedon
 Shadow Of Inferno
 Shooter Mencho
