@@ -1,7 +1,7 @@
 Aczino
 Aileri
+Aioria de Leo
 Alejo Blue
-Alemao Highaura
 Ali Al-bulaihi
 Alta Lacra Crush
 Alta Lacra Enpinta
@@ -14,6 +14,7 @@ Audxoss
 Aura Max
 Baianinha Do Leo
 Baro Ironbolt
+Bax Sho
 Bellaa
 Bellarion
 Black Coffe
@@ -26,15 +27,16 @@ Brad Rp
 Brujo De Catemaco
 Bruxo
 Caguei No Mato
+Canserbero
 Cardique
 Carechimpa
 Children Fat
 Chrisz Papichulo
 Coca
+Comandante Mono
 Combwe
 Convictus
 Cougar
-Cris Lowe
 Curandeiro Do Role
 Danfer Paralize
 Dass Mercenary
@@ -48,7 +50,6 @@ Dios
 Dominant Megazzor
 Domino Edited
 Domino Knight
-Domino Monk
 Dominoe
 Don Chukitho
 Download System
@@ -85,7 +86,6 @@ Gabacho
 Gangster
 Gdzerah
 Gekkeso
-Ghost Nomad
 Good Hands
 Good Job
 Grinchzera
@@ -105,7 +105,7 @@ Igaao Bonebreaker
 Igao Bomba
 Ikz Majo
 Isla
-It Bandidao
+Jan Glop
 Jeffin
 Jelu
 Jin-woo
@@ -148,7 +148,6 @@ Maldito Dani
 Mandala Isback
 Marlboro
 Marolo Atomico
-Master Fly
 Master Rullex
 Master Sinaloa
 Mata Puercos
@@ -173,7 +172,6 @@ Natan
 Natividady
 Nature
 Neorozyy
-Netanyahu
 New Age
 Neymar
 Nightblood
@@ -196,8 +194,8 @@ Phantasm Tank
 Phzerah Rp
 Pistolinha Vapo Vapo
 Plagenz
-Poppy
 Power Abuser
+Primoxx
 Princess Nikita
 Project Wladislaw
 Project Xitolao
@@ -271,7 +269,6 @@ Vaex Shadowleaf
 Valente Pingo
 Vegetto
 Ventaniia
-Wyhsiyt
 Xeosnar
 Xerife Chefe
 Yayo Louco
