@@ -11,6 +11,7 @@ Askov
 Assilant
 Audxoss
 Aura Max
+Azukona
 Baianinha Do Leo
 Baro Ironbolt
 Bax Sho
@@ -25,6 +26,7 @@ Brabox Telario
 Brad Rp
 Brujo De Catemaco
 Bruxo
+Cabelinsz
 Caguei No Mato
 Canserbero
 Cardique
@@ -59,7 +61,6 @@ Edzyn
 El Chrisz
 El Marlboro
 Eldel Chrisz
-Elena
 Elithe Ek
 End Game
 Energy
@@ -75,6 +76,7 @@ Eu Tanko Fi
 Ever Namor
 Fake Kenshi
 Flam Dtona
+Forca Oculta
 Francheskita
 Freyr
 Frogzer
@@ -127,7 +129,6 @@ Kurius Manaafull
 Kusa Mastersin
 La Chilindrina
 La Rubia Margot
-Lagrimas
 Lalo Mora
 Leonlel
 Li Shenlong
@@ -135,18 +136,14 @@ Linha
 Little Guun
 Lord Juan
 Los Del Bohio
-Luanzerah
 Lucien
 Lukzinskk
 Lurran Lowe
 Mal Viz
-Maldito Dani
 Mandala Isback
 Marlboro
 Marolo Atomico
-Master Rullex
 Master Sinaloa
-Mata Puercos
 Mec Fantasy
 Medasyo
 Meliodas Billionaire
@@ -220,11 +217,11 @@ Shadow Of Inferno
 Shooter Mencho
 Sixte
 Smash Burguer
+Sodiacka
 Solsticio De Verao
 Sorc Bandido
 Sorcerer Alone
 Sorcerer Of Fearles
-Sorczim
 Soul Of Assilant
 Soulblack Id
 Sucuri
@@ -244,9 +241,7 @@ Thigs Leader
 Thorvick
 Thorvik Ulra
 Thotth Al Hazed
-Thotthzed
 Tiembla
-Tiico
 Tiro No Vento
 Toma Toma Bau Bau
 Tomy Hit
