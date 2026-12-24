@@ -121,6 +121,7 @@ Kiko-kiko
 Kiko-ms
 Kikoek
 King Chukitho
+King Heal
 King Nano
 King Theuziin
 Knight Do Role
