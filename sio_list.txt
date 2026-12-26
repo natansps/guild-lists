@@ -46,6 +46,7 @@ Comandante Mono
 Combwe
 Convictus
 Cougar
+Curador De Banidos
 Curandeiro Do Role
 Danfer Paralize
 Dass Mercenary
@@ -154,6 +155,7 @@ Lurran Lowe
 Mal Viz
 Maldito Ayker
 Maldito Lacra
+Malik Al-mago
 Mandala Isback
 Marlboro
 Marolo Atomico
@@ -195,6 +197,7 @@ Pajaroo
 Pala Baloso
 Pantei Jelado
 Para Fal
+Parabellum Sz
 Perrozito Loko
 Phantasm Tank
 Phzerah Rp
