@@ -35,6 +35,7 @@ Brutius
 Bruxo
 Cabelinsz
 Caguei No Mato
+Canario Belga
 Canserbero
 Cardique
 Carechimpa
@@ -46,6 +47,7 @@ Comandante Mono
 Combwe
 Convictus
 Cougar
+Cryz
 Curador De Banidos
 Curandeiro Do Role
 Danfer Paralize
@@ -90,6 +92,7 @@ Flam Dtona
 Floryzinha
 Forca Oculta
 Francheskita
+Fresita
 Freyr
 Frogzer
 Funkyzy
@@ -117,6 +120,7 @@ Igao Bomba
 Ikz Majo
 Isla
 Jan Glop
+Jannik
 Jeffin
 Jelu
 Jin-woo
@@ -177,6 +181,7 @@ Momo Ayase
 My Little Tonchis
 Mzt Florexita
 Nada Muda
+Names
 Natan
 Natividady
 Nature
