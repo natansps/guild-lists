@@ -139,7 +139,6 @@ Kikoek
 King Chukitho
 King Heal
 King Nano
-King Theuziin
 Knight Do Role
 Krebbs
 Kryoo
@@ -161,6 +160,7 @@ Lurran Lowe
 Mal Viz
 Maldito Ayker
 Maldito Lacra
+Maldito Theuziin
 Malik Al-mago
 Mandala Isback
 Marlboro
