@@ -53,6 +53,7 @@ Curador De Banidos
 Curandeiro Do Role
 Danfer Paralize
 Dass Mercenary
+Dead Runner Respawn
 Dead Wolf
 Deady
 Destroyer Old
@@ -233,6 +234,7 @@ Rei Alencer
 Rei Invencivel
 Rem-rem
 Renato Cariane
+Rhoothless
 Right Side
 Riin
 Robin Sem Hood
@@ -296,6 +298,7 @@ Ventaniia
 Xeosnar
 Xerife Chefe
 Yayo Louco
+Zampino
 Zior
 Zukuna
 Zurdoo
